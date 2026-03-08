@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI-Powered Plumbing Management App
 
-## Getting Started
+![Project Banner](https://via.placeholder.com/800x400?text=AI-Powered+Plumbing+Management+App)
 
-First, run the development server:
+## English Description
+
+A mobile-first web application designed for plumbing contractors to manage their projects efficiently. This tool allows professionals to track "Before & After" photos, organize project statuses, and share a professional, dedicated photo gallery with their clients using a secure link.
+
+### 🚀 Key Features
+- **Admin Dashboard**: Centralized view for ongoing and past project management.
+- **RTL Support**: Full Right-to-Left styling tailored perfectly for Hebrew speakers.
+- **Secure Authentication**: Safe and easy login powered by Firebase Auth.
+- **Dynamic Project Tracking**: Real-time project pages with active status tracking.
+- **Shared Client Gallery**: A beautiful, unguessable client-facing URL to showcase "Before, During, & After" photos.
+
+### 💻 Tech Stack
+- **Next.js 14**
+- **Tailwind CSS**
+- **Firebase (Auth, Firestore, Storage)**
+- **Lucide Icons**
+
+### 🛠️ Setup Instructions
+
+To run this project locally, you must create a `.env.local` file in the root directory and provide your Firebase credentials.
+
+```env
+NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_auth_domain
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_storage_bucket
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_messaging_sender_id
+NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
+```
+
+Run the development server:
 
 ```bash
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## תיאור בעברית
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+אפליקציית רשת מתקדמת, המותאמת במיוחד למובייל עבור קבלני אינסטלציה, לניהול יעיל של פרויקטים. הכלי מאפשר לאנשי מקצוע לעקוב אחר תמונות "לפני ואחרי", לארגן סטטוסים של עבודות, ולשתף גלריית תמונות מקצועית וייעודית עם הלקוחות שלהם באמצעות קישור מאובטח.
 
-## Learn More
+### 🚀 תכונות מרכזיות
+- **לוח בקרה (Admin Dashboard)**: ניהול מרוכז לפרויקטים פעילים וקודמים.
+- **תמיכה ב-RTL (עברית)**: עיצוב מלא מימין לשמאל, מותאם באופן מושלם לדוברי עברית.
+- **התחברות מאובטחת**: התחברות קלה ובטוחה באמצעות Firebase Auth.
+- **מעקב פרויקטים בדינמיות**: עמודי פרויקט דינמיים הכוללים מעקב אחר סטטוס העבודה.
+- **תצוגת לקוח משותפת (גלריה)**: קישור ייחודי ומאובטח לשיתוף תמונות "לפני, במהלך ואחרי" מול הלקוח.
 
-To learn more about Next.js, take a look at the following resources:
+### 💻 טכנולוגיות (Tech Stack)
+- **Next.js 14**
+- **Tailwind CSS**
+- **Firebase (Auth, Firestore, Storage)**
+- **Lucide Icons**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 🛠️ הוראות התקנה
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+כדי להריץ את הפרויקט באופן מקומי, עליך ליצור קובץ `.env.local` בתיקיית השורש של הפרויקט ולהוסיף אליו את פרטי ההתחברות של Firebase.
 
-## Deploy on Vercel
+```env
+NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_auth_domain
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_storage_bucket
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_messaging_sender_id
+NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+הפעלת שרת הפיתוח:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run dev
+# או
+yarn dev
+```
